@@ -131,7 +131,7 @@ mvn test
 
 Дефолтный администратор:
 - username: `admin`
-- password: `password`
+- password: `admin123`
 
 ## Документация
 
