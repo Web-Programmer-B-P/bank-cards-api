@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: db/migration/v1__create_users_table.yaml
+  - include:
+      file: db/migration/v2__create_cards_table.yaml
+  - include:
+      file: db/migration/v3__insert_default_admin.yaml
