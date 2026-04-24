@@ -14,8 +14,8 @@ databaseChangeLog:
                   value: admin@bankcards.com
               - column:
                   name: password
-                  # BCrypt хэш от "password"
-                  value: "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi"
+                  # BCrypt хэш от "admin123"
+                  value: "$2a$10$aJ78VNLxmVRsn.fEepLsDePPDdgDAyweEZufwzMhN23JPbtF7qib."
               - column:
                   name: role
                   value: ADMIN
